@@ -1,0 +1,18 @@
+# Communication costs of monitored quantum sensing
+
+> Local frequency estimation with ideal passive Ramsey probes, independent Poisson X flips and a charged classical transcript between the record holders and receiver.
+
+## Scientific route
+
+- [Overview](README.md) gives the cost comparison and scope.
+- [Experiment](science/model.md) fixes the operating point, access restrictions, signed exposure and full-record benchmark.
+- [Converse](science/converse.md) proves the sharp hard-cap upper bound for arbitrary probes with references. Preserve the order of maximization and averaging across leaves.
+- [Constructions](science/protocols.md) gives the central sign, conditional means, assisted parity and no-signalling argument. The one-bit and assisted coefficients are achievable guarantees.
+- [Budgets](science/budgets.md) proves the all-budget order and mean-cost curve, then lists physical exceptions.
+
+## Reading and verification
+
+- [Attribution](references/RELATED_WORK.md) identifies the earlier results and locates their differences from this experiment.
+- [Bibliography](references/references.bib) contains source records.
+- [Learning guide](learning/README.md), [tutorial bridge](learning/BRIDGE.md) and [milestones](learning/MILESTONES.md) connect one trajectory to the communication problem.
+- [Finite checks](verification/README.md) explains how to run and interpret the [Python calculations](verification/run_checks.py). The proofs establish the asymptotics.
